@@ -23,6 +23,18 @@ For any queries regarding the code contact the corresponding author at
 
 ------------------------------------------------------------------------
 
+## Origin and acknowledgement
+
+This repository originated as a copy of
+[HicResearch/PICTURES-DementiaClassifier](https://github.com/HicResearch/PICTURES-DementiaClassifier),
+written by **Parminder Singh Reel** under the PICTURES Exemplar-2 project.
+That repository is the original source of this code and is the version cited
+in the published article; it is gratefully acknowledged.
+
+This copy is maintained independently by J. Douglas Steele and is being
+developed separately, so it may diverge from the original.
+------------------------------------------------------------------------
+
 ## Table of Contents
 - [Introduction](#introduction)
 - [Dementia Cohort Identification Pipeline](#dementia-cohort-identification-pipeline)
